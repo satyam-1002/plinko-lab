@@ -2,13 +2,13 @@
 
 A fully provably-fair Plinko game built for the **Daphnis Labs Full-Stack Developer Intern** take-home assignment.
 
+---
+
 ## Live Links
 
-| Resource | URL |
-|----------|-----|
-| **Live App** | https://plinko-lab.vercel.app *(deploy to update)* |
-| **Verifier** | https://plinko-lab.vercel.app/verify |
-| **Example Round** | https://plinko-lab.vercel.app/verify?serverSeed=b2a5f3f32a4d9c6ee7a8c1d33456677890abcdeffedcba0987654321ffeeddcc&clientSeed=candidate-hello&nonce=42&dropColumn=6 |
+- App: https://daphnis-labs-assignment-9g6g.vercel.app
+- Verifier: https://daphnis-labs-assignment-9g6g.vercel.app/verify
+- History: https://daphnis-labs-assignment-9g6g.vercel.app/history
 
 ---
 
