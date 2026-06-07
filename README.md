@@ -4,6 +4,12 @@ A fully provably-fair Plinko game built for the **Daphnis Labs Full-Stack Develo
 
 ---
 
+## Final Deployment
+
+This project is deployed and can be accessed using the links below.
+
+---
+
 ## Live Links
 
 - App: https://daphnis-labs-assignment-9g6g.vercel.app
